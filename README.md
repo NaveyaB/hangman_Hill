@@ -6,25 +6,37 @@ Players must guess the hidden word letter by letter before the hangman drawing i
 🚀 Features
 
 🎯 Random word generation
+
 ⌨️ Keyboard letter input
+
 ❤️ Limited lives/chances system
+
 📈 Real-time word progress display
+
 🎨 Responsive and clean UI
+
 🔄 Restart / Play Again option
+
 ⚡ Fast and lightweight browser game
 
 🛠️ Technologies Used
 
 HTML5
+
 CSS3
+
 JavaScript 
 
 🎮 How to Play
 
 Start the game
+
 Guess letters one by one
+
 Correct letters reveal the hidden word
+
 Wrong guesses reduce remaining chances
+
 Win by completing the word before chances run out
 
 📂 Project Structure
@@ -42,9 +54,13 @@ hangman-game/
 💡 Future Improvements
 
 Difficulty levels
+
 Timer mode
+
 Multiplayer support
+
 Sound effects
+
 Score tracking system
 
 👨‍💻 Author
