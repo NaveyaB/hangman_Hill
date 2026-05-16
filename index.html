@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Hangman | Elite Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="word-list.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="background-decor"></div>
+
+<div class="container">
+    <!-- Game Modal -->
+<div class="game-modal">
+    <div class="content">
+        <span class="close-btn">&times;</span>
+        <div class="result-icon">
+            <!-- SVG will be injected here by JS -->
+        </div>
+        <h2 class="result-title">Victory!</h2>
+        <p class="result-text">The secret word was: <b>apple</b></p>
+        <button class="play-again">PLAY AGAIN</button>
+    </div>
+</div>
+
+
+    <!-- Left: Hangman Drawing -->
+    <div class="hangman-box">
+        <div class="gallows-stand">
+            <img src="images/f0.svg" alt="Hangman">
+        </div>
+        <h1>HANGMAN</h1>
+    </div>
+
+    <!-- Right: Controls -->
+    <div class="game-box">
+        <ul class="word-display"></ul>
+        
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="label">HINT</span>
+                <b class="hint-text">Loading...</b>
+            </div>
+            <div class="stat-item">
+                <span class="label">MISTAKES</span>
+                <b class="guesses-text">0 / 6</b>
+            </div>
+        </div>
+
+        <div class="keyboard"></div>
+    </div>
+</div>
+
+</body>
+</html>
