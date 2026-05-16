@@ -1,0 +1,5 @@
+<svg width="200" height="250" viewBox="0 0 200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 230H180M50 230V20M50 20H150V50" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="150" cy="75" r="25" stroke="#ff4757" stroke-width="6"/>
+  <path d="M150 100V170M150 120L120 150M150 120L180 150M150 170L120 210M150 170L180 210" stroke="#ff4757" stroke-width="6" stroke-linecap="round"/>
+</svg>
